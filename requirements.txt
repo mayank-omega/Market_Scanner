@@ -1,0 +1,15 @@
+# ============================================================
+# requirements.txt — RUNTIME dependencies (Layer 2: Ingestion)
+# ============================================================
+# Install: pip install -r requirements.txt
+
+# ── Data fetching ────────────────────────────────────────────
+yfinance>=0.2.36
+
+# ── Data processing ──────────────────────────────────────────
+pandas>=2.1.0
+numpy>=1.26.0
+pytz>=2024.1
+
+# ── Serialisation (Parquet snapshots) ────────────────────────
+pyarrow>=14.0.0
