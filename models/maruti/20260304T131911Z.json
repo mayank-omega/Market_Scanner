@@ -1,0 +1,18 @@
+{
+  "symbol": "maruti",
+  "version": "20260304T131911Z",
+  "backend": "xgboost",
+  "forward_days": 3,
+  "feature_names": [
+    "maruti_rsi_14",
+    "maruti_macd_12_26",
+    "maruti_macd_signal_9",
+    "maruti_macd_hist_12_26_9",
+    "maruti_atr_14",
+    "maruti_momentum_3d",
+    "maruti_momentum_5d",
+    "maruti_volatility_score",
+    "maruti_trend_strength"
+  ],
+  "trained_at": "2026-03-04T13:19:11.588571+00:00"
+}

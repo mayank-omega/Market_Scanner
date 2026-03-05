@@ -1,0 +1,18 @@
+{
+  "symbol": "sbin",
+  "version": "20260303T150842Z",
+  "backend": "xgboost",
+  "forward_days": 3,
+  "feature_names": [
+    "sbin_rsi_14",
+    "sbin_macd_12_26",
+    "sbin_macd_signal_9",
+    "sbin_macd_hist_12_26_9",
+    "sbin_atr_14",
+    "sbin_momentum_3d",
+    "sbin_momentum_5d",
+    "sbin_volatility_score",
+    "sbin_trend_strength"
+  ],
+  "trained_at": "2026-03-03T15:08:42.438073+00:00"
+}

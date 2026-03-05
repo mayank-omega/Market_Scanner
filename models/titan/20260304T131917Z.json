@@ -1,0 +1,18 @@
+{
+  "symbol": "titan",
+  "version": "20260304T131917Z",
+  "backend": "xgboost",
+  "forward_days": 3,
+  "feature_names": [
+    "titan_rsi_14",
+    "titan_macd_12_26",
+    "titan_macd_signal_9",
+    "titan_macd_hist_12_26_9",
+    "titan_atr_14",
+    "titan_momentum_3d",
+    "titan_momentum_5d",
+    "titan_volatility_score",
+    "titan_trend_strength"
+  ],
+  "trained_at": "2026-03-04T13:19:17.534372+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "symbol": "itc",
+  "version": "20260303T150838Z",
+  "backend": "xgboost",
+  "forward_days": 3,
+  "feature_names": [
+    "itc_rsi_14",
+    "itc_macd_12_26",
+    "itc_macd_signal_9",
+    "itc_macd_hist_12_26_9",
+    "itc_atr_14",
+    "itc_momentum_3d",
+    "itc_momentum_5d",
+    "itc_volatility_score",
+    "itc_trend_strength"
+  ],
+  "trained_at": "2026-03-03T15:08:38.854880+00:00"
+}

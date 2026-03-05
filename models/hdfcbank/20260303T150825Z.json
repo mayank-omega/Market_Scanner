@@ -1,0 +1,18 @@
+{
+  "symbol": "hdfcbank",
+  "version": "20260303T150825Z",
+  "backend": "xgboost",
+  "forward_days": 3,
+  "feature_names": [
+    "hdfcbank_rsi_14",
+    "hdfcbank_macd_12_26",
+    "hdfcbank_macd_signal_9",
+    "hdfcbank_macd_hist_12_26_9",
+    "hdfcbank_atr_14",
+    "hdfcbank_momentum_3d",
+    "hdfcbank_momentum_5d",
+    "hdfcbank_volatility_score",
+    "hdfcbank_trend_strength"
+  ],
+  "trained_at": "2026-03-03T15:08:25.772743+00:00"
+}

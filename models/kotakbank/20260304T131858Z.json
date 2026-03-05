@@ -1,0 +1,18 @@
+{
+  "symbol": "kotakbank",
+  "version": "20260304T131858Z",
+  "backend": "xgboost",
+  "forward_days": 3,
+  "feature_names": [
+    "kotakbank_rsi_14",
+    "kotakbank_macd_12_26",
+    "kotakbank_macd_signal_9",
+    "kotakbank_macd_hist_12_26_9",
+    "kotakbank_atr_14",
+    "kotakbank_momentum_3d",
+    "kotakbank_momentum_5d",
+    "kotakbank_volatility_score",
+    "kotakbank_trend_strength"
+  ],
+  "trained_at": "2026-03-04T13:18:58.860522+00:00"
+}
